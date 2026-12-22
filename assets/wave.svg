@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84" fill="none" role="img" aria-label="Afham Nil Wave Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="840" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0C1324" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.16" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="2" y="2" width="836" height="80" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .fw1 { animation: fwSlide 13s linear infinite; }
+    .fw2 { animation: fwSlideRev 9.5s linear infinite; }
+    .p1 { animation: rise 5.2s ease-in-out infinite; }
+    .p2 { animation: rise 6.4s ease-in-out 1.2s infinite; }
+    .p3 { animation: rise 4.8s ease-in-out 2.1s infinite; }
+    .p4 { animation: rise 5.8s ease-in-out 0.6s infinite; }
+    .footTitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      fill: #E2E8F0;
+    }
+    @keyframes fwSlide {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-840px); }
+    }
+    @keyframes fwSlideRev {
+      0% { transform: translateX(-840px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes rise {
+      0% { transform: translateY(10px); opacity: 0; }
+      35%, 65% { opacity: 0.85; }
+      100% { transform: translateY(-18px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect x="2" y="2" width="836" height="80" rx="16" fill="url(#footBg)" />
+
+    <g>
+      <circle class="p1" cx="130" cy="54" r="1.8" fill="#38BDF8" />
+      <circle class="p2" cx="275" cy="58" r="1.5" fill="#A78BFA" />
+      <circle class="p3" cx="565" cy="56" r="1.7" fill="#2DD4BF" />
+      <circle class="p4" cx="710" cy="52" r="1.6" fill="#38BDF8" />
+    </g>
+
+    <g class="fw1">
+      <path d="M0 48 C140 30, 280 68, 420 48 C560 30, 700 68, 840 48 C980 30, 1120 68, 1260 48 C1400 30, 1540 68, 1680 48 L1680 84 L0 84 Z" fill="url(#fWave1)" />
+    </g>
+    <g class="fw2">
+      <path d="M0 58 C140 72, 280 42, 420 58 C560 72, 700 42, 840 58 C980 72, 1120 42, 1260 58 C1400 72, 1540 42, 1680 58 L1680 84 L0 84 Z" fill="url(#fWave2)" />
+    </g>
+
+    <text x="420" y="45" text-anchor="middle" class="footTitle">AFHAM NIL</text>
+  </g>
+
+  <rect x="2" y="2" width="836" height="80" rx="16" stroke="#1E293B" stroke-width="1.5" />
+</svg>

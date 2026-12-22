@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268" fill="none" role="img" aria-label="Afham Nil GitHub Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="268" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0C1324" />
+      <stop offset="100%" stop-color="#0A0F1D" />
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#A855F7" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="25%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A78BFA" />
+      <stop offset="75%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+      <animate attributeName="x1" values="-100%;100%" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="wave1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.20" />
+    </linearGradient>
+    <linearGradient id="wave2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.14" />
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16" />
+    </pattern>
+    <radialGradient id="gridFade" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="840" height="268" fill="url(#gridFade)" />
+    </mask>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="836" height="264" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .orbA { animation: floatA 11s ease-in-out infinite; }
+    .orbB { animation: floatB 14s ease-in-out infinite; }
+    .orbC { animation: floatC 9s ease-in-out infinite; }
+    .waveSlow { animation: waveSlide 14s linear infinite; }
+    .waveFast { animation: waveSlideReverse 10s linear infinite; }
+    .pulseRing {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .star1 { animation: twinkle 3.2s ease-in-out infinite; }
+    .star2 { animation: twinkle 4.1s ease-in-out 0.8s infinite; }
+    .star3 { animation: twinkle 3.6s ease-in-out 1.6s infinite; }
+    .star4 { animation: twinkle 4.8s ease-in-out 0.4s infinite; }
+    .borderRunner {
+      stroke-dasharray: 220 1946;
+      animation: traceBorder 9s linear infinite;
+    }
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 54px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .tagline {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      fill: #CBD5E1;
+    }
+    .pillText {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      fill: #E2E8F0;
+    }
+
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(38px, 18px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-42px, -20px); }
+    }
+    @keyframes floatC {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(20px, -16px); }
+    }
+    @keyframes waveSlide {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-840px); }
+    }
+    @keyframes waveSlideReverse {
+      0% { transform: translateX(-840px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.85; }
+      75%, 100% { transform: scale(2.8); opacity: 0; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes traceBorder {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -2166; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="836" height="264" rx="20" fill="url(#bgGrad)" />
+    <rect width="840" height="268" fill="url(#dotGrid)" mask="url(#gridMask)" />
+
+    <g class="orbA">
+      <ellipse cx="190" cy="80" rx="230" ry="125" fill="url(#orbCyan)" />
+    </g>
+    <g class="orbB">
+      <ellipse cx="660" cy="170" rx="250" ry="135" fill="url(#orbViolet)" />
+    </g>
+    <g class="orbC">
+      <ellipse cx="430" cy="230" rx="210" ry="90" fill="url(#orbTeal)" />
+    </g>
+
+    <g fill="#E2E8F0">
+      <circle class="star1" cx="92" cy="60" r="1.6" />
+      <circle class="star2" cx="155" cy="142" r="1.2" />
+      <circle class="star3" cx="235" cy="48" r="1.4" fill="#38BDF8" />
+      <circle class="star4" cx="618" cy="54" r="1.5" fill="#A78BFA" />
+      <circle class="star1" cx="720" cy="102" r="1.3" />
+      <circle class="star2" cx="764" cy="62" r="1.7" fill="#38BDF8" />
+      <circle class="star3" cx="118" cy="196" r="1.2" fill="#A78BFA" />
+      <circle class="star4" cx="695" cy="188" r="1.4" />
+    </g>
+
+    <g class="waveSlow">
+      <path d="M0 220 C140 190, 280 250, 420 220 C560 190, 700 250, 840 220 C980 190, 1120 250, 1260 220 C1400 190, 1540 250, 1680 220 L1680 268 L0 268 Z" fill="url(#wave1Grad)" />
+    </g>
+    <g class="waveFast">
+      <path d="M0 234 C140 260, 280 206, 420 234 C560 260, 700 206, 840 234 C980 260, 1120 206, 1260 234 C1400 260, 1540 206, 1680 234 L1680 268 L0 268 Z" fill="url(#wave2Grad)" />
+    </g>
+
+    <!-- Handle Pill -->
+    <g>
+      <rect x="357" y="40" width="126" height="28" rx="14" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-width="1" />
+      <circle class="pulseRing" cx="375" cy="54" r="3.8" fill="#34D399" />
+      <circle cx="375" cy="54" r="3.4" fill="#34D399" />
+      <text x="388" y="58" class="pillText">@Afhannil</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="420" y="136" text-anchor="middle" class="title" fill="url(#nameGrad)">Afham Nil</text>
+
+    <!-- Accent Bar -->
+    <rect x="364" y="152" width="112" height="2.5" rx="1.25" fill="url(#borderGlow)" opacity="0.85" />
+
+    <!-- Bio -->
+    <text x="420" y="188" text-anchor="middle" class="tagline">Some people collect followers. I collect experiences.</text>
+  </g>
+
+  <rect x="2" y="2" width="836" height="264" rx="20" stroke="#1E293B" stroke-width="1.5" />
+  <rect class="borderRunner" x="2" y="2" width="836" height="264" rx="20" stroke="url(#borderGlow)" stroke-width="1.8" stroke-linecap="round" />
+</svg>
