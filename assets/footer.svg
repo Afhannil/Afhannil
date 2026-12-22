@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" fill="none" role="img" aria-label="Animated aurora wave footer">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="840" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0C1324" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.16" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="2" y="2" width="836" height="108" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .fw1 { animation: fwSlide 13s linear infinite; }
+    .fw2 { animation: fwSlideRev 9.5s linear infinite; }
+    .p1 { animation: rise 5.2s ease-in-out infinite; }
+    .p2 { animation: rise 6.4s ease-in-out 1.2s infinite; }
+    .p3 { animation: rise 4.8s ease-in-out 2.1s infinite; }
+    .p4 { animation: rise 5.8s ease-in-out 0.6s infinite; }
+    .foot-title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      fill: #38BDF8;
+    }
+    .foot-sub {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      fill: #CBD5E1;
+    }
+    @keyframes fwSlide {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-840px); }
+    }
+    @keyframes fwSlideRev {
+      0% { transform: translateX(-840px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes rise {
+      0% { transform: translateY(14px); opacity: 0; }
+      35%, 65% { opacity: 0.85; }
+      100% { transform: translateY(-22px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect x="2" y="2" width="836" height="108" rx="18" fill="url(#footBg)" />
+
+    <!-- Rising Ambient Spark Particles -->
+    <g>
+      <circle class="p1" cx="130" cy="78" r="1.8" fill="#38BDF8" />
+      <circle class="p2" cx="275" cy="84" r="1.5" fill="#A78BFA" />
+      <circle class="p3" cx="565" cy="80" r="1.7" fill="#2DD4BF" />
+      <circle class="p4" cx="710" cy="76" r="1.6" fill="#38BDF8" />
+    </g>
+
+    <!-- Animated Seamless Waves -->
+    <g class="fw1">
+      <path d="M0 70 C140 48, 280 94, 420 70 C560 48, 700 94, 840 70 C980 48, 1120 94, 1260 70 C1400 48, 1540 94, 1680 70 L1680 112 L0 112 Z" fill="url(#fWave1)" />
+    </g>
+    <g class="fw2">
+      <path d="M0 82 C140 100, 280 62, 420 82 C560 100, 700 62, 840 82 C980 100, 1120 62, 1260 82 C1400 100, 1540 62, 1680 82 L1680 112 L0 112 Z" fill="url(#fWave2)" />
+    </g>
+
+    <!-- Centered Footer Text -->
+    <text x="420" y="42" text-anchor="middle" class="foot-title">AFHAM NIL  •  @AFHANNIL</text>
+    <text x="420" y="65" text-anchor="middle" class="foot-sub">Thanks for stopping by — always open to good vibes &amp; new experiences.</text>
+  </g>
+
+  <rect x="2" y="2" width="836" height="108" rx="18" stroke="#1E293B" stroke-width="1.5" />
+</svg>
