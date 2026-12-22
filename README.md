@@ -17,13 +17,7 @@
 <h3 align="center">Connect With Me</h3>
 
 <p align="center">
-  <a href="https://x.com/Afhamnill" target="_blank" rel="noopener noreferrer" title="Follow @Afhamnill on X">
-    <img src="./assets/social-x.svg" width="380" alt="X (Twitter): @Afhamnill" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" title="Discord UID: afhameth">
-    <img src="./assets/social-discord.svg" width="380" alt="Discord UID: afhameth" />
-  </a>
+  <a href="https://x.com/Afhamnill" target="_blank" rel="noopener noreferrer" title="Follow @Afhamnill on X"><img src="./assets/social-x.svg" width="380" alt="X (Twitter): @Afhamnill" /></a>&nbsp;&nbsp;<a href="https://discord.com/app" target="_blank" rel="noopener noreferrer" title="Discord UID: afhameth"><img src="./assets/social-discord.svg" width="380" alt="Discord UID: afhameth" /></a>
 </p>
 
 <p align="center">
